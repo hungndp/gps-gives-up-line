@@ -2,18 +2,19 @@
 """Where the GPS Finally Gives Up, One Line.
 
 Writes the single line a GPS speaks out loud at the moment it finally stops
-trying to place you, to entry.txt: one line, 107 characters. The line is built
-in two parts: SETUP states the incident (four ignored turns in six minutes) and
-PUNCH is the device giving up (switching itself off, leaving the driver with only
-their own voice). The device blames the driver, then quits — flat, faintly
-passive-aggressive navigation voice; twist word last, then stop.
+trying to place you, to entry.txt: one line, 128 characters. The line is built
+in two parts: SETUP states the incident in clipped device register (four turns
+ignored in six minutes) and PUNCH is the device giving up and confessing (route
+deleted, then the deadpan admission that the road on screen was a screensaver
+for the last three miles). A confession, not an insult: the GPS never was placing
+the driver at all. Flat, specific, surprising; dismissive "anyway" last, then stop.
 """
 
 import os
 from pathlib import Path
 
-SETUP = "You have ignored four turns in six minutes. "
-PUNCH = "I am switching myself off. The next voice you hear is your own."
+SETUP = "Four turns ignored in six minutes. "
+PUNCH = "Route deleted. I've been showing you a screensaver of a road for the last three miles anyway."
 LINE = SETUP + PUNCH
 
 
